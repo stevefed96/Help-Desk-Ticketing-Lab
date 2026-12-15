@@ -73,9 +73,10 @@ Opened the customer portal and verified that:
 
 ## Supporting Evidence
 
-Screenshots captured during the lab:
+**Customer portal:** Welcome message and five request categories.
 
-- `jira-customer-portal.png`
-- `jira-login-request-form.png`
+![Customer portal](../screenshots/jira-customer-portal.jpg)
 
-These screenshots will be added to the repository's documentation assets.
+**Custom login request form:** Required Summary and Description fields and security guidance.
+
+![Custom login request form](../screenshots/jira-login-request-form.jpg)

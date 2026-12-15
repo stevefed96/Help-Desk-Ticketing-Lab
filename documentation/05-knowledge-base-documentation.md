@@ -182,11 +182,9 @@ The article converts lessons from a technical incident into practical guidance f
 
 ## Supporting Evidence
 
-Screenshot captured during the lab:
+**Published knowledge base article:** Employee-facing Windows account-lockout guidance.
 
-- `jira-knowledge-base-article.png` — Published Confluence article containing the account-lockout troubleshooting guidance.
-
-This screenshot will be added to the repository's documentation assets.
+![Published knowledge base article](../screenshots/jira-knowledge-base-article.png)
 
 ## Conclusion
 

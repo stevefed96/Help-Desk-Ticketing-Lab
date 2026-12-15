@@ -249,11 +249,9 @@ This exercise demonstrated the first three stages and preparation of a structure
 
 ## Supporting Evidence
 
-Screenshot captured during the exercise:
+**Simulated Tier 2 handoff:** The internal note records impact and recommendations; no actual reassignment or fix was performed.
 
-- `jira-tier2-escalation.png` — High-priority incident and simulated Tier 2 escalation documentation
-
-The screenshot will be added to the repository's documentation assets.
+![Simulated Tier 2 handoff](../screenshots/jira-tier2-escalation.jpg)
 
 ## Conclusion
 

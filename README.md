@@ -93,7 +93,29 @@ The article provides employees with safe troubleshooting guidance, instructions 
 
 ## Lab Documentation
 
-Detailed walkthroughs, screenshots, and technical findings will be organized in the `documentation/` directory.
+| Section | Walkthrough |
+|---|---|
+| 01 | [Jira Service Desk Setup](documentation/01-jira-service-desk-setup.md) |
+| 02 | [Ticket Management and Prioritization](documentation/02-ticket-management-and-prioritization.md) |
+| 03 | [Active Directory Incident Troubleshooting](documentation/03-active-directory-incident-troubleshooting.md) |
+| 04 | [Tier 2 Escalation and Incident Management](documentation/04-tier2-escalation-and-incident-management.md) |
+| 05 | [Knowledge Base Documentation](documentation/05-knowledge-base-documentation.md) |
+
+All 11 images are in the [screenshots directory](screenshots/) and linked from their relevant walkthroughs.
+
+## Selected Evidence
+
+**Completed Jira ticket IT-1**
+
+![Resolved ticket: Completed and Fixed](screenshots/jira-ticket-resolved.jpg)
+
+**Active Directory Security Event ID 4740**
+
+![Account lockout recorded on DC01](screenshots/ad-event-4740-lockout.png)
+
+**Published customer-facing knowledge base article**
+
+![Published Windows account lockout article](screenshots/jira-knowledge-base-article.png)
 
 ## Related Project
 

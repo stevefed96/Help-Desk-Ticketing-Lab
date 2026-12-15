@@ -345,14 +345,21 @@ This distinction is important because a technician must separate verified eviden
 
 ## Supporting Evidence
 
-Screenshots captured during the investigation:
+**Initial Active Directory status:** Account was enabled and not locked at the initial check.
 
-- `ad-account-status-check.png` — Initial Active Directory account verification
-- `ad-account-lockout-confirmed.png` — Confirmed account lockout
-- `ad-event-4740-lockout.png` — Windows Security Event ID 4740
-- `ad-account-access-restored.png` — Successful domain authentication
+![Initial Active Directory status](../screenshots/ad-account-status-check.png)
 
-These screenshots will be added to the repository's documentation assets.
+**Reproduced lockout:** Active Directory shows LockedOut = True.
+
+![Reproduced lockout](../screenshots/ad-account-lockout-confirmed.png)
+
+**Security Event 4740:** DC01 recorded the locked account and caller CLIENT01.
+
+![Security Event 4740](../screenshots/ad-event-4740-lockout.png)
+
+**Authentication restored:** CLIENT01 whoami output confirms ad\jsmith.
+
+![Authentication restored](../screenshots/ad-account-access-restored.png)
 
 ## Conclusion
 
@@ -362,4 +369,4 @@ The investigation was documented through Jira Service Management to demonstrate 
 
 ---
 
-**Lab note:** All incident scenarios were performed for educational purposes within an isolated virtual environment.
+**Lab note:** The account-lockout reproduction took place in an isolated virtual environment; the employee report was simulated.

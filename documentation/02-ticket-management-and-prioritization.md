@@ -40,7 +40,7 @@ The request included:
 
 Assigned the ticket to myself as the Tier 1 technician.
 
-Selected Medium priority based on:
+Retained the existing Medium priority based on:
 
 - A single affected employee.
 - Loss of access to the employee's workstation.
@@ -149,10 +149,14 @@ Actual priority assignments depend on an organization's service-level agreements
 
 ## Supporting Evidence
 
-Screenshots captured during the lab:
+**Initial support request:** Customer-submitted IT-1 incident.
 
-- `jira-first-support-ticket.png` — Initial incident submission
-- `jira-ticket-triage.png` — Ticket assignment, priority, and active investigation
-- `jira-ticket-resolved.png` — Completed incident and verified resolution
+![Initial support request](../screenshots/jira-first-support-ticket.jpg)
 
-Screenshots will be added to the repository's documentation assets.
+**Ticket triage:** Work in Progress, assigned technician, and Medium priority.
+
+![Ticket triage](../screenshots/jira-ticket-triage.jpg)
+
+**Ticket closure:** Completed status and Fixed resolution.
+
+![Ticket closure](../screenshots/jira-ticket-resolved.jpg)
